@@ -256,6 +256,8 @@ A curated list of awesome AI resources—including papers, datasets, projects, a
 - [dify](https://github.com/langgenius/dify) - Dify is an open-source LLM app development platform. Dify's intuitive interface combines AI workflow, RAG pipeline, agent capabilities, model management, observability features and more, letting you quickly go from prototype to production.
 - [LLaMA-Factory](https://github.com/hiyouga/LLaMA-Factory) - Unified Efficient Fine-Tuning of 100+ LLMs (ACL 2024)
 
+
+- [Lynote AI Study Agent](https://github.com/lynote-ai/ai-study-agent) - A tutor skill with table-driven permissions, source-grounded study planning and a scripted behavior benchmark; own-material generation requires API keys.
 ## Books
 
 - [Deep Learning](https://www.deeplearningbook.org/) - By Ian Goodfellow, Yoshua Bengio, and Aaron Courville.
